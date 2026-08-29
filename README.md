@@ -1,18 +1,8 @@
 # Haseeb Hassan
 
-**Building systems where software meets intelligence.**
+**Backend Developer & AI Engineer — Python, FastAPI, and the systems that connect intelligence to production.**
 
-I'm an AI Engineer with a background in Computer Science, currently pursuing an MS in Artificial Intelligence at Air University. I work at the intersection of AI, backend engineering, and real-world product development — my interest isn't limited to training models, it's figuring out how AI becomes part of an actual system: connected to APIs, databases, users, workflows, and production environments.
-
-```text
-Idea
-  ↓
-Intelligence
-  ↓
-Architecture
-  ↓
-Working Product
-```
+I'm currently pursuing an MS in Artificial Intelligence at Air University, on top of a Computer Science background. My focus is backend engineering with Python and FastAPI — building the APIs, databases, and infrastructure that AI features actually run on.
 
 ---
 
@@ -22,42 +12,22 @@ Working Product
 
 ---
 
-### 🧰 Technical Toolkit
+### 🧰 Stack
 
-**Intelligence** — Python · TensorFlow · Keras · Scikit-learn · LLMs · Generative AI · RAG · LangChain · LangGraph
+**Backend** — Python · FastAPI · Flask · REST APIs · PostgreSQL · MongoDB · Redis · Supabase
 
-**Backend** — FastAPI · Flask · REST APIs · PostgreSQL · MongoDB · Redis · Supabase
+**AI** — LLMs · RAG · LangChain · LangGraph · TensorFlow · Keras · Scikit-learn
 
-**Engineering** — Docker · AWS · Git · GitHub · API Architecture
+**Engineering** — Docker · AWS · Git · GitHub
 
 **Frontend** — React · Next.js · TypeScript · Tailwind CSS
-
----
-
-### 🧠 How I think about AI
-
-A model becomes valuable when it becomes part of a system. I like exploring how AI systems can reason over information, use tools, interact with external services, retrieve relevant knowledge, make workflows more intelligent, and ultimately solve practical problems.
 
 ---
 
 ### 📌 Currently
 
 🎓 MS in Artificial Intelligence — Air University
-🧠 Exploring Agentic AI, LLM systems, and advanced Generative AI
-⚙️ Building with Python, FastAPI, LangChain, LangGraph, PostgreSQL, and Supabase
+⚙️ Building with Python, FastAPI, PostgreSQL, and Supabase
 🚀 Focused on turning AI capabilities into reliable software products
 
----
-
-### 📖 Beyond the repository
-
-Every project here represents something I'm either building → testing → breaking → improving → learning from. I'm particularly interested in opportunities involving AI Engineering, Generative AI, Backend Development, and Intelligent Systems.
-
-```python
-while learning:
-    keep_building()
-```
-
-📍 Islamabad, Pakistan
-
-Welcome to my corner of GitHub.
+📍 Khyber Pakhtunkhwa, Pakistan
