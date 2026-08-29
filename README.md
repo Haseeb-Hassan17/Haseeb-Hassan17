@@ -1,33 +1,35 @@
-# Haseeb Hassan
+# Hi, I'm Haseeb Hassan 👋
 
-**Backend Developer & AI Engineer — Python, FastAPI, and the systems that connect intelligence to production.**
+I'm an **AI Engineer and Backend Developer** currently pursuing an **MS in Artificial Intelligence at AIR University, Islamabad**.
 
-I'm currently pursuing an MS in Artificial Intelligence at Air University, on top of a Computer Science background. My focus is backend engineering with Python and FastAPI — building the APIs, databases, and infrastructure that AI features actually run on.
+I build AI-powered applications and backend systems designed for real-world use. My work focuses on turning AI ideas into reliable products — from **LLM applications and AI agents** to **RAG pipelines, APIs, databases, and backend infrastructure**.
 
----
+I believe building with AI is more than integrating a model into an application. A good system requires thoughtful architecture, reliable data flow, proper context management, security, and failure handling.
 
-### 💼 Experience
+## What I Work With
 
-**WeWebWizards** (Remote) — built features on a multi-tenant Audit & Compliance platform: role-aware flows, a standards library, filtering/aggregation tooling, bulk operations, printable reports, and AI-driven content generation. Stack: React, TypeScript, Supabase, Node/Express, Docker, Azure.
+**AI & Machine Learning**
+LLMs · Generative AI · RAG · AI Agents · LangChain · LangGraph · Prompt Engineering · TensorFlow
 
----
+**Backend & Systems**
+Python · FastAPI · Node.js · Express.js · REST APIs · Authentication · Authorization
 
-### 🧰 Stack
+**Databases & Infrastructure**
+PostgreSQL · Supabase · MongoDB · Redis · Docker · AWS
 
-**Backend** — Python · FastAPI · Flask · REST APIs · PostgreSQL · MongoDB · Redis · Supabase
+**Frontend**
+React · Next.js · TypeScript · Tailwind CSS
 
-**AI** — LLMs · RAG · LangChain · LangGraph · TensorFlow · Keras · Scikit-learn
+## What I'm Interested In
 
-**Engineering** — Docker · AWS · Git · GitHub
+* Building production-ready AI applications
+* AI Agents and Agentic Workflows
+* Retrieval-Augmented Generation (RAG)
+* Intelligent backend systems
+* Scalable AI infrastructure
 
-**Frontend** — React · Next.js · TypeScript · Tailwind CSS
+I'm particularly interested in solving problems where **AI can create practical, measurable value** — improving how people work, learn, and make decisions.
 
----
+### Let's Connect
 
-### 📌 Currently
-
-🎓 MS in Artificial Intelligence — Air University
-⚙️ Building with Python, FastAPI, PostgreSQL, and Supabase
-🚀 Focused on turning AI capabilities into reliable software products
-
-📍 Khyber Pakhtunkhwa, Pakistan
+If you're building something interesting at the intersection of **AI, software engineering, and real-world impact**, feel free to explore my repositories or connect with me.
