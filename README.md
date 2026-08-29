@@ -1,36 +1,63 @@
-# Hi, I'm Haseeb Hassan 👋
+# Haseeb Hassan
 
-I'm an **AI Engineer and Computer Science graduate** currently pursuing an **MS in Artificial Intelligence at Air University**.
+**Building systems where software meets intelligence.**
 
-My work focuses on building practical AI-powered systems and backend applications, combining **Artificial Intelligence, Generative AI, LLMs, RAG systems, and modern web technologies**.
+I'm an AI Engineer with a background in Computer Science, currently pursuing an MS in Artificial Intelligence at Air University. I work at the intersection of AI, backend engineering, and real-world product development — my interest isn't limited to training models, it's figuring out how AI becomes part of an actual system: connected to APIs, databases, users, workflows, and production environments.
 
-## What I Work With
-
-**AI & Machine Learning**
-Python • Deep Learning • TensorFlow • Keras • Scikit-learn • Generative AI • LLMs • RAG • LangChain • LangGraph
-
-**Backend & APIs**
-FastAPI • Flask • REST APIs • Authentication & Authorization • PostgreSQL • MongoDB • Redis
-
-**Full-Stack & Cloud**
-React • Next.js • TypeScript • Supabase • Docker • AWS • Git/GitHub
-
-## Featured Interests
-
-* 🤖 AI Agents and Agentic Systems
-* 🧠 Large Language Models & Generative AI
-* 🔍 Retrieval-Augmented Generation (RAG)
-* ⚡ Backend Systems and AI API Development
-* 🏗️ Building production-ready AI applications
-
-## A Little About Me
-
-I enjoy working on projects where AI is not just a concept, but becomes part of a useful product. My goal is to build intelligent systems that combine strong backend architecture with modern AI capabilities.
-
-Currently, I'm expanding my knowledge through my **MS in Artificial Intelligence at Air University** while continuing to build and experiment with AI-driven applications.
+```text
+Idea
+  ↓
+Intelligence
+  ↓
+Architecture
+  ↓
+Working Product
+```
 
 ---
 
-### 📫 Let's Connect
+### 💼 Experience
 
-Feel free to explore my repositories and projects. I'm always interested in meaningful opportunities, collaborations, and challenging problems involving **AI, Generative AI, and backend systems**.
+**WeWebWizards** (Remote) — built features on a multi-tenant Audit & Compliance platform: role-aware flows, a standards library, filtering/aggregation tooling, bulk operations, printable reports, and AI-driven content generation. Stack: React, TypeScript, Supabase, Node/Express, Docker, Azure.
+
+---
+
+### 🧰 Technical Toolkit
+
+**Intelligence** — Python · TensorFlow · Keras · Scikit-learn · LLMs · Generative AI · RAG · LangChain · LangGraph
+
+**Backend** — FastAPI · Flask · REST APIs · PostgreSQL · MongoDB · Redis · Supabase
+
+**Engineering** — Docker · AWS · Git · GitHub · API Architecture
+
+**Frontend** — React · Next.js · TypeScript · Tailwind CSS
+
+---
+
+### 🧠 How I think about AI
+
+A model becomes valuable when it becomes part of a system. I like exploring how AI systems can reason over information, use tools, interact with external services, retrieve relevant knowledge, make workflows more intelligent, and ultimately solve practical problems.
+
+---
+
+### 📌 Currently
+
+🎓 MS in Artificial Intelligence — Air University
+🧠 Exploring Agentic AI, LLM systems, and advanced Generative AI
+⚙️ Building with Python, FastAPI, LangChain, LangGraph, PostgreSQL, and Supabase
+🚀 Focused on turning AI capabilities into reliable software products
+
+---
+
+### 📖 Beyond the repository
+
+Every project here represents something I'm either building → testing → breaking → improving → learning from. I'm particularly interested in opportunities involving AI Engineering, Generative AI, Backend Development, and Intelligent Systems.
+
+```python
+while learning:
+    keep_building()
+```
+
+📍 Islamabad, Pakistan
+
+Welcome to my corner of GitHub.
