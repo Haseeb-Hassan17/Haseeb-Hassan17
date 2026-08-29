@@ -1,35 +1,52 @@
-# Hi, I'm Haseeb Hassan 👋
+# Haseeb Hassan
 
-I'm an **AI Engineer and Backend Developer** currently pursuing an **MS in Artificial Intelligence at AIR University, Islamabad**.
+### AI Engineer building intelligent systems for real-world problems.
 
-I build AI-powered applications and backend systems designed for real-world use. My work focuses on turning AI ideas into reliable products — from **LLM applications and AI agents** to **RAG pipelines, APIs, databases, and backend infrastructure**.
+Currently pursuing an **MS in Artificial Intelligence at AIR University, Islamabad**.
 
-I believe building with AI is more than integrating a model into an application. A good system requires thoughtful architecture, reliable data flow, proper context management, security, and failure handling.
+I work at the intersection of **AI Engineering and Backend Engineering**, building intelligent applications from AI-powered systems and agentic workflows to the backend infrastructure that supports them.
 
-## What I Work With
+I enjoy turning complex ideas into practical, reliable software — with a strong focus on modern AI technologies, scalable architecture, and real-world applications.
 
-**AI & Machine Learning**
-LLMs · Generative AI · RAG · AI Agents · LangChain · LangGraph · Prompt Engineering · TensorFlow
+---
 
-**Backend & Systems**
-Python · FastAPI · Node.js · Express.js · REST APIs · Authentication · Authorization
+## 🧠 AI Engineering
 
-**Databases & Infrastructure**
-PostgreSQL · Supabase · MongoDB · Redis · Docker · AWS
+**LLM & Generative AI**
+`OpenAI` · `Groq` · `Hugging Face` · `Transformers`
 
-**Frontend**
-React · Next.js · TypeScript · Tailwind CSS
+**AI Frameworks & Agentic Systems**
+`LangChain` · `LangGraph` · `LangSmith`
 
-## What I'm Interested In
+**RAG & Knowledge Systems**
+`RAG` · `ChromaDB` · `FAISS` · `Vector Databases`
 
-* Building production-ready AI applications
-* AI Agents and Agentic Workflows
-* Retrieval-Augmented Generation (RAG)
-* Intelligent backend systems
-* Scalable AI infrastructure
+**Machine Learning & Deep Learning**
+`Python` · `TensorFlow` · `Keras` · `Scikit-learn` · `Pandas` · `NumPy`
 
-I'm particularly interested in solving problems where **AI can create practical, measurable value** — improving how people work, learn, and make decisions.
+---
 
-### Let's Connect
+## ⚙️ Backend Engineering
 
-If you're building something interesting at the intersection of **AI, software engineering, and real-world impact**, feel free to explore my repositories or connect with me.
+**Backend Development**
+`Python` · `FastAPI` · `Node.js` · `Express.js`
+
+**Databases**
+`PostgreSQL` · `MongoDB` · `Supabase` · `Redis`
+
+**Infrastructure & Deployment**
+`Docker` · `AWS` · `Linux`
+
+**Development Tools**
+`Git` · `GitHub` · `REST APIs`
+
+---
+
+### Currently focused on
+
+**Agentic AI · AI Agents · RAG Systems · LLM Applications · Multi-Agent Systems · Scalable Backend Architecture**
+
+---
+
+> Building AI is exciting.
+> **Building AI that actually works in the real world is engineering.**
